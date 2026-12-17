@@ -1,19 +1,18 @@
 {
-  "generated_at": "2026-12-17T10:35:20.860750+02:00",
+  "generated_at": "2026-12-17T18:41:19.679526+02:00",
   "channels": 90,
-  "programmes": 6983,
-  "programmes_with_artwork": 460,
+  "programmes": 7132,
+  "programmes_with_artwork": 445,
   "programmes_with_artwork_by_source": {
     "alpha": 58,
-    "skai": 5,
     "digea_fallback": 6,
-    "ant1": 12,
+    "skai": 2,
     "open": 9,
     "star": 28,
-    "mega": 41,
+    "mega": 40,
     "ertcosmos": 79,
     "ert1": 54,
-    "ert2": 69,
+    "ert2": 70,
     "ert3": 99
   },
   "matched_programme_titles": [
@@ -57,12 +56,10 @@
     "[K8] Cash or Trash",
     "[K8] Cash or Trash (Ε)",
     "[K8] Deal",
-    "[K8] Extreme Makeover Home Edition (Ε)",
     "[K8] First Dates",
     "[K8] Happy Day στον Alpha, XIV",
     "[K8] Live News",
     "[K8] Mega Non Stop",
-    "[K8] Mega Stories (Ε)",
     "[K8] Mega Σαββατοκύριακο",
     "[K8] Stars System",
     "[K8] Stars System (Ε)",
@@ -73,7 +70,6 @@
     "[K8] Two and a Half Men",
     "[K8] Άσε μας ρε Μαμά (Ε)",
     "[K8] Ώρα Ελλάδος",
-    "[K8] Αταίριαστοι",
     "[K8] Δύο Μαύρα Πουκάμισα",
     "[K8] Εξελίξεις Τώρα",
     "[K8] Επαφή (Ε)",
@@ -96,7 +92,6 @@
     "[K8] Τροχός της Τύχης",
     "[K8] Τροχός της Τύχης (Ε)",
     "[K8] Χαμογέλα και Πάλι!",
-    "[K] Ant1 News",
     "[K] Η Θεία από το Σικάγο",
     "[K] Θυρίδα Τηλεπώλησης",
     "[K] Ο Ατσίδας",
@@ -236,8 +231,8 @@
   "artwork_source": "Official Greek broadcaster programme images and Digea fallback; channel-scoped title matching",
   "official_source_title_counts": {
     "alpha": 16,
-    "mega": 109,
-    "ant1": 66,
+    "mega": 111,
+    "ant1": 0,
     "skai": 6,
     "star": 22,
     "open": 12,
@@ -246,6 +241,8 @@
     "ert3": 63,
     "ertcosmos": 54
   },
-  "official_source_errors": {},
-  "ert_programmes_collected": 301
+  "official_source_errors": {
+    "ant1": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "ert_programmes_collected": 302
 }
