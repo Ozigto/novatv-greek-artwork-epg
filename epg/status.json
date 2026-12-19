@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-19T10:04:50.035599+02:00",
+  "generated_at": "2026-12-19T17:29:48.163730+02:00",
   "channels": 90,
   "programmes": 7508,
-  "programmes_with_artwork": 438,
+  "programmes_with_artwork": 452,
   "programmes_with_artwork_by_source": {
     "alpha": 53,
-    "skai": 4,
+    "skai": 7,
     "digea_fallback": 6,
+    "ant1": 11,
     "open": 6,
     "star": 32,
     "mega": 38,
@@ -51,6 +52,7 @@
     "[K8] The Chase",
     "[K8] The Chase (Ε)",
     "[K8] The Chase Special",
+    "[K8] The Roadshow",
     "[K8] The Voice of Greece Powered by Telekom",
     "[K8] Άσε μας ρε Μαμά (Ε)",
     "[K8] Έρωτας με Διαφορά (Ε)",
@@ -64,7 +66,6 @@
     "[K8] Ο Ροζ Γάτος",
     "[K8] Οι Απαράδεκτοι",
     "[K8] Οικογενειακές Ιστορίες (Ε)",
-    "[K8] Ρεπορτάζ στις 10",
     "[K8] Σαββατοκύριακο με τον Μάνεση, X",
     "[K8] Σπίτι Είναι... (Ε)",
     "[K8] Τα Μυστικά της Εδέμ (Ε)",
@@ -74,6 +75,7 @@
     "[K8] Τρελή Οικογένεια (Ε)",
     "[K8] Χαμογέλα και Πάλι!",
     "[K]  Ο Νταγκ Αποσυνδέεται (Doug Unplugs)",
+    "[K] Ant1 News",
     "[K] Bluey",
     "[K] Booba",
     "[K] Croods Family Tree",
@@ -81,6 +83,7 @@
     "[K] Oddbods",
     "[K] Pocoyo",
     "[K] Tom and Jerry Show",
+    "[K] Δελτίο στη Νοηματική",
     "[K] Η Μάσα και ο Αρκούδος (Masha and the Bear)",
     "[K] Η Νεράιδα και το Παλικάρι",
     "[K] Η Τρου και το Βασίλειο του Ουράνιου Τόξου (True and the Rainbow Kingdom)",
@@ -232,8 +235,8 @@
   "artwork_source": "Official Greek broadcaster programme images and Digea fallback; channel-scoped title matching",
   "official_source_title_counts": {
     "alpha": 12,
-    "mega": 109,
-    "ant1": 0,
+    "mega": 110,
+    "ant1": 68,
     "skai": 5,
     "star": 39,
     "open": 12,
@@ -242,8 +245,6 @@
     "ert3": 67,
     "ertcosmos": 53
   },
-  "official_source_errors": {
-    "ant1": "HTTPError: HTTP Error 403: Forbidden"
-  },
+  "official_source_errors": {},
   "ert_programmes_collected": 299
 }
