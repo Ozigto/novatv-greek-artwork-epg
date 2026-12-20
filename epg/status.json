@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T10:21:47.047990+02:00",
+  "generated_at": "2026-12-20T17:42:43.807739+02:00",
   "channels": 90,
   "programmes": 7469,
-  "programmes_with_artwork": 454,
+  "programmes_with_artwork": 453,
   "programmes_with_artwork_by_source": {
     "alpha": 55,
-    "skai": 2,
+    "skai": 1,
     "digea_fallback": 7,
     "ant1": 15,
     "open": 5,
@@ -68,7 +68,6 @@
     "[K8] Οι Απαράδεκτοι",
     "[K8] Οικογενειακές Ιστορίες (Ε)",
     "[K8] Ποιος Θέλει να Γίνει Εκατομμυριούχος; (Ε)",
-    "[K8] Ρεπορτάζ στις 10",
     "[K8] Σαββατοκύριακο με τον Μάνεση, X",
     "[K8] Σπίτι Είναι... (Ε)",
     "[K8] Τα Μυστικά της Εδέμ (Ε)",
@@ -221,8 +220,8 @@
   "artwork_source": "Official Greek broadcaster programme images and Digea fallback; channel-scoped title matching",
   "official_source_title_counts": {
     "alpha": 13,
-    "mega": 112,
-    "ant1": 69,
+    "mega": 111,
+    "ant1": 74,
     "skai": 5,
     "star": 37,
     "open": 9,
