@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-25T11:10:45.161501+02:00",
+  "generated_at": "2026-12-25T19:15:36.165233+02:00",
   "channels": 90,
   "programmes": 7331,
-  "programmes_with_artwork": 425,
+  "programmes_with_artwork": 422,
   "programmes_with_artwork_by_source": {
     "alpha": 48,
-    "skai": 3,
     "ant1": 16,
     "digea_fallback": 2,
     "star": 39,
@@ -60,7 +59,6 @@
     "[K8] The Chase (Ε)",
     "[K8] The Roadshow",
     "[K8] Άσε μας ρε Μαμά (Ε)",
-    "[K8] Αταίριαστοι",
     "[K8] Εντιμότατοι Κερατάδες (Ε)",
     "[K8] Ευτυχισμένοι Μαζί (Ε)",
     "[K8] Μόνος στο Σπίτι (Home Alone)",
@@ -235,7 +233,7 @@
   "official_source_title_counts": {
     "alpha": 12,
     "mega": 114,
-    "ant1": 70,
+    "ant1": 69,
     "skai": 5,
     "star": 32,
     "open": 7,
