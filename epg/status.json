@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:58:42.852277+02:00",
+  "generated_at": "2026-12-27T18:59:36.945220+02:00",
   "channels": 90,
   "programmes": 7335,
   "programmes_with_artwork": 442,
@@ -62,7 +62,6 @@
     "[K8] Ο Χιονάνθρωπος (Jack Frost)",
     "[K8] Οικογενειακές Ιστορίες (Ε)",
     "[K8] Ποιος Θέλει να Γίνει Εκατομμυριούχος; (Ε)",
-    "[K8] Ρεπορτάζ στις 10",
     "[K8] Σαββατοκύριακο με τον Μάνεση, X",
     "[K8] Σπίτι Είναι... (Ε)",
     "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)",
@@ -77,6 +76,7 @@
     "[K] Minibods",
     "[K] PJ Masks: Power Heroes",
     "[K] Rainbow Bubblegem",
+    "[K] Stoiximan GBL 2026 - 27: ΠΑΟΚ - Παναθηναϊκός AKTOR",
     "[K] The Weasy Family",
     "[K] Tom and Jerry Show",
     "[K] Wacky Races!",
@@ -217,8 +217,8 @@
   "artwork_source": "Official Greek broadcaster programme images and Digea fallback; channel-scoped title matching",
   "official_source_title_counts": {
     "alpha": 13,
-    "mega": 114,
-    "ant1": 68,
+    "mega": 113,
+    "ant1": 69,
     "skai": 5,
     "star": 35,
     "open": 10,
