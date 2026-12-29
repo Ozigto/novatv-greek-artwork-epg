@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-29T11:44:03.084067+02:00",
+  "generated_at": "2026-12-29T20:08:32.393835+02:00",
   "channels": 90,
-  "programmes": 7183,
-  "programmes_with_artwork": 464,
+  "programmes": 7122,
+  "programmes_with_artwork": 460,
   "programmes_with_artwork_by_source": {
     "alpha": 53,
-    "skai": 4,
     "ant1": 11,
     "open": 6,
     "digea_fallback": 4,
@@ -63,7 +62,7 @@
     "[K8] Άσε μας ρε Μαμά (Ε)",
     "[K8] Ώρα Ελλάδος",
     "[K8] Αντώνης Ρέμος: 30 Χρόνια (Ε)",
-    "[K8] Αταίριαστοι",
+    "[K8] Είσαι το Ταίρι μου (Ε)",
     "[K8] Εξελίξεις Τώρα",
     "[K8] Ευτυχισμένοι Μαζί (Ε)",
     "[K8] Η Πρόταση (The Proposal)",
@@ -91,6 +90,7 @@
     "[K] Η Μάσα και ο Αρκούδος (Masha and the Bear)",
     "[K] Θυρίδα Τηλεπώλησης",
     "[K] Λόραξ (Dr. Seuss' the Lorax)",
+    "[K] Το Κόκκινο Δωμάτιο (Ε)",
     "mindZet",
     "Άγρια Ελλάδα",
     "Άιντε Βαλκάνια",
@@ -237,15 +237,15 @@
   "artwork_source": "Official Greek broadcaster programme images and Digea fallback; channel-scoped title matching",
   "official_source_title_counts": {
     "alpha": 12,
-    "mega": 116,
-    "ant1": 64,
-    "skai": 5,
+    "mega": 118,
+    "ant1": 67,
+    "skai": 6,
     "star": 30,
     "open": 11,
     "ert1": 38,
     "ert2": 49,
     "ert3": 71,
-    "ertcosmos": 52
+    "ertcosmos": 51
   },
   "official_source_errors": {},
   "ert_programmes_collected": 309
