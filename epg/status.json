@@ -1,12 +1,11 @@
 {
-  "generated_at": "2027-01-02T11:19:02.938537+02:00",
+  "generated_at": "2027-01-02T18:56:57.012919+02:00",
   "channels": 90,
   "programmes": 7414,
-  "programmes_with_artwork": 427,
+  "programmes_with_artwork": 425,
   "programmes_with_artwork_by_source": {
     "alpha": 40,
     "digea_fallback": 13,
-    "skai": 2,
     "ant1": 11,
     "open": 2,
     "star": 23,
@@ -74,7 +73,6 @@
     "[K8] Οικογενειακές Ιστορίες (Ε)",
     "[K8] Πάτερ Γκομένιος",
     "[K8] Πες τα Χρυσόστομε",
-    "[K8] Ρεπορτάζ στις 10",
     "[K8] Το Σόι σου, IV (Ε)",
     "[K8] Χαμογέλα και Πάλι!",
     "[K]  Ο Νταγκ Αποσυνδέεται (Doug Unplugs)",
@@ -226,8 +224,8 @@
   "artwork_source": "Official Greek broadcaster programme images and Digea fallback; channel-scoped title matching",
   "official_source_title_counts": {
     "alpha": 13,
-    "mega": 113,
-    "ant1": 68,
+    "mega": 112,
+    "ant1": 64,
     "skai": 6,
     "star": 35,
     "open": 10,
@@ -236,6 +234,8 @@
     "ert3": 68,
     "ertcosmos": 52
   },
-  "official_source_errors": {},
+  "official_source_errors": {
+    "mega": "HTTPError: HTTP Error 404: Not Found"
+  },
   "ert_programmes_collected": 289
 }
